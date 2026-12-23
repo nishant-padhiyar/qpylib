@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.10
+- Update dependency versions: Flask 3.1.3, Werkzeug 3.1.9, Jinja2 3.1.6, itsdangerous 2.2.0, requests 2.33.0,
+cryptography 50.0.0, pylint 4.0.9 and pytest 9.0.3.
+- Require Python 3.10 or later. CI Build and test now run on Python 3.11.
+- Update pylint configuration for pylint 4.
+
 ## 2.0.9
 - Add override for `qpylib.REST` default timeout.
 

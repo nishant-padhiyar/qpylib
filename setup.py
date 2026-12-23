@@ -24,6 +24,7 @@ def main():
         license="SPDX-License-Identifier: Apache-2.0",
         url="https://github.com/ibm/qpylib",
         packages=setuptools.find_packages(),
+        python_requires=">=3.10",
         install_requires=[
             "flask>=1.1",
             "requests>=2.22,<3",
